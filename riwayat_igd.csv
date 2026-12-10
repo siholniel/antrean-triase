@@ -1,4 +1,4 @@
-P001,Gilang,18,sakit dada,1,95,145,80,3,0,MERAH,1,Dipanggil
-P002,Anhar,19,sakit gigi,1,60,120,90,0,1,MERAH,1,Dipanggil
-002,akda,19,sakit perut,1,100,100,95,7,0,MERAH,1,Dipanggil
-005,nadna,29,sakit perut,1,90,85,97,15,0,MERAH,1,Dipanggil
+P001,Gilang,18,sakit dada,Umum,0,0,0,95,145,80,3,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
+P002,Anhar,19,sakit gigi,Umum,0,0,0,60,120,90,0,1,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
+002,akda,19,sakit perut,Umum,0,0,0,100,100,95,7,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
+005,nadna,29,sakit perut,Umum,0,0,0,90,85,97,15,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-

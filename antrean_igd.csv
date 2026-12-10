@@ -1,3 +1,7 @@
-1,a,12,gatau,1,100,150,50,7,0,MERAH,1,Antrean
-001,jajd,19,sakit perut,1,100,120,97,15,0,HIJAU,3,Antrean
-P009,kaksda,19,sakit dada,1,90,120,97,15,0,HIJAU,3,Antrean
+1,a,12,gatau,Umum,0,0,0,100,150,50,7,0,0,0,0,0,MERAH,1,Tidak tersimpan (data lama),-1,Antrean,-,-,-,-
+P010,hahsj,0,,Umum,0,32765,-1453290432,32765,-1453290432,32765,1157131424,0,0,0,0,0,MERAH,1,Tidak bernapas; Suhu >= 39 C; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Antrean,-,-,-,-
+P011,aha,15,sakit ,Umum,0,40,65,75,140,89,7,0,0,0,0,0,MERAH,1,Suhu >= 39 C; SpO2 < 90%; GCS <= 8,-1,Antrean,-,-,-,-
+P012,hdf,16,sakit',Umum,0,5,100,150,40,50,12,0,0,0,0,0,MERAH,1,Suhu <= 28 C; SpO2 < 90%; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Antrean,-,-,-,-
+P013,hhad,83,sakit,Umum,60,40,100,120,100,98,13,0,0,0,1,0,MERAH,1,Suhu >= 39 C,12,Antrean,anhar,-,-,-
+001,jajd,19,sakit perut,Umum,0,0,0,100,120,97,15,0,0,0,0,0,HIJAU,3,Tidak tersimpan (data lama),-1,Antrean,-,-,-,-
+P009,kaksda,19,sakit dada,Umum,0,0,0,90,120,97,15,0,0,0,0,0,HIJAU,3,Tidak tersimpan (data lama),-1,Antrean,-,-,-,-
