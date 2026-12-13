@@ -1,4 +1,13 @@
-P001,Gilang,18,sakit dada,Umum,0,0,0,95,145,80,3,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
-P002,Anhar,19,sakit gigi,Umum,0,0,0,60,120,90,0,1,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
-002,akda,19,sakit perut,Umum,0,0,0,100,100,95,7,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
-005,nadna,29,sakit perut,Umum,0,0,0,90,85,97,15,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-
+ID,Nama,Umur,Keluhan,Departemen,RR,Suhu,BB,Nadi,Sistolik,SpO2,GCS,Pendarahan,Hamil,Oksigen,Bingung,Skala2,Kode,Skor,Alasan,NEWS2,Status,Petugas,Perawat,Dokter,Ruangan,Diagnosa,Asal,KeIGD,Arahan,WaktuMasuk,Resep
+P001,Gilang,18,sakit dada,Umum,0,0,0,95,145,80,3,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-,-,-,0,-,-,-
+P002,Anhar,19,sakit gigi,Umum,0,0,0,60,120,90,0,1,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-,-,-,0,-,-,-
+002,akda,19,sakit perut,Umum,0,0,0,100,100,95,7,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-,-,-,0,-,-,-
+005,nadna,29,sakit perut,Umum,0,0,0,90,85,97,15,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-,-,-,0,-,-,-
+1,a,12,gatau,Umum,0,0,0,100,150,50,7,0,0,0,0,0,MERAH,1,Tidak tersimpan (data lama),-1,Selesai,-,-,dr. Anhar,R01,sakit,-,0,-,-,-
+P010,hahsj,0,,Umum,0,32765,-1453290432,32765,-1453290432,32765,1157131424,0,0,0,0,0,MERAH,1,Tidak bernapas; Suhu >= 39 C; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Dipindah ke ICU,-,-,dr. Gilang,R02,-,-,0,ICU (anhar),-,-
+P011,aha,15,sakit ,Umum,0,40,65,75,140,89,7,0,0,0,0,0,MERAH,1,Suhu >= 39 C; SpO2 < 90%; GCS <= 8,-1,Ditangani,-,-,dr. Rizky,U01,-,-,0,-,-,-
+P012,hdf,16,sakit',Umum,0,5,100,150,40,50,12,0,0,0,0,0,MERAH,1,Suhu <= 28 C; SpO2 < 90%; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Ditangani,-,-,dr. Hazel,U02,-,-,0,-,-,-
+00014,hahdha,62,sakit dada,Saraf,70,38,65,100,130,89,8,0,0,1,0,0,MERAH,1,SpO2 < 90%; GCS <= 8,9,Selesai,anhar,anhar,dr. Niel,S01,-,-,0,-,-,-
+P013,hhad,83,sakit,IGD,60,40,100,120,100,98,13,0,0,0,1,0,MERAH,1,Suhu >= 39 C,12,Dimonitor,anhar,jjj,-,O01,-,-,0,-,-,-
+P010,hahsj,0,,ICU,0,32765,-1453290432,32765,-1453290432,32765,1157131424,0,0,0,0,0,MERAH,1,Tidak bernapas; Suhu >= 39 C; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Ditangani,-,-,dr. ICU (contoh),I01,-,IGD,0,ICU (anhar),-,-
+00015,jadj,27,sakit kaki,IGD,18,35,70,80,120,98,15,0,0,0,0,0,HIJAU,3,Tidak memenuhi kriteria MERAH/KUNING; Dipindah ke IGD oleh anhar: sakit,3,Dimonitor,ahdha,jdad,-,O02,-,-,1,-,-,-
