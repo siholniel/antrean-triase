@@ -28,7 +28,7 @@ struct Ruangan { string kode, jenis; };
 
 vector<Pasien> antrean, riwayat;
 vector<Dokter> daftarDokter;
-const vector<string> DEPT = {"Umum", "Bedah", "Anak", "Jantung", "Saraf", "Gigi"};
+const vector<string> DEPT = {"Umum", "Bedah", "Anak", "Jantung", "Saraf", "Gigi", "Forensik"};
 const vector<Ruangan> RUANG = {
     {"R01","IGD"}, {"R02","IGD"}, {"I01","ICU"}, {"I02","ICU"}, 
     {"U01","Umum"}, {"U02","Umum"}, {"B01","Bedah"}, {"A01","Anak"}, 
@@ -246,7 +246,7 @@ void registrasi() {
     // Pasien HITAM (DOA) langsung dicatat selesai/meninggal tanpa antre ICU
     if (p.skor == 4) {
         p.departemen = "Forensik/Jenazah";
-        p.status = "Meninggal (DOA)";
+        p.status = "Meninggal.";
         riwayat.push_back(p);
         detail(p);
         cout << ">> Pasien berkode HITAM dicatat ke riwayat (tidak memakan slot ICU).\n";
@@ -906,7 +906,7 @@ int main() {
         aksi[m - 1]();
         isiOtomatis();
         simpanSemua();
-        baris("\nTekan Enter untuk kembali ke menu...");
+        baris("\nTekan Enter untuk kembali ke menu.");
     }
     simpanSemua();
     cout << "Data tersimpan. Program selesai.\n";

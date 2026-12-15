@@ -5,9 +5,18 @@ P002,Anhar,19,sakit gigi,Umum,0,0,0,60,120,90,0,1,0,0,0,0,MERAH,1,-,-1,Dipanggil
 005,nadna,29,sakit perut,Umum,0,0,0,90,85,97,15,0,0,0,0,0,MERAH,1,-,-1,Dipanggil,-,-,-,-,-,-,0,-,-,-
 1,a,12,gatau,Umum,0,0,0,100,150,50,7,0,0,0,0,0,MERAH,1,Tidak tersimpan (data lama),-1,Selesai,-,-,dr. Anhar,R01,sakit,-,0,-,-,-
 P010,hahsj,0,,Umum,0,32765,-1453290432,32765,-1453290432,32765,1157131424,0,0,0,0,0,MERAH,1,Tidak bernapas; Suhu >= 39 C; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Dipindah ke ICU,-,-,dr. Gilang,R02,-,-,0,ICU (anhar),-,-
-P011,aha,15,sakit ,Umum,0,40,65,75,140,89,7,0,0,0,0,0,MERAH,1,Suhu >= 39 C; SpO2 < 90%; GCS <= 8,-1,Ditangani,-,-,dr. Rizky,U01,-,-,0,-,-,-
-P012,hdf,16,sakit',Umum,0,5,100,150,40,50,12,0,0,0,0,0,MERAH,1,Suhu <= 28 C; SpO2 < 90%; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Ditangani,-,-,dr. Hazel,U02,-,-,0,-,-,-
+P011,aha,15,sakit ,Umum,0,40,65,75,140,89,7,0,0,0,0,0,MERAH,1,Suhu >= 39 C; SpO2 < 90%; GCS <= 8,-1,Selesai,-,-,dr. Rizky,U01,pilih,-,0,-,-,-
+P012,hdf,16,sakit',Umum,0,5,100,150,40,50,12,0,0,0,0,0,MERAH,1,Suhu <= 28 C; SpO2 < 90%; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Selesai,-,-,dr. Hazel,U02,pulang,-,0,-,-,-
 00014,hahdha,62,sakit dada,Saraf,70,38,65,100,130,89,8,0,0,1,0,0,MERAH,1,SpO2 < 90%; GCS <= 8,9,Selesai,anhar,anhar,dr. Niel,S01,-,-,0,-,-,-
-P013,hhad,83,sakit,IGD,60,40,100,120,100,98,13,0,0,0,1,0,MERAH,1,Suhu >= 39 C,12,Dimonitor,anhar,jjj,-,O01,-,-,0,-,-,-
+P013,hhad,83,sakit,IGD,60,40,100,120,100,98,13,0,0,0,1,0,MERAH,1,Suhu >= 39 C,12,Ditangani,anhar,jjj,dr. IGD (contoh 2),R02,-,-,0,-,-,-
 P010,hahsj,0,,ICU,0,32765,-1453290432,32765,-1453290432,32765,1157131424,0,0,0,0,0,MERAH,1,Tidak bernapas; Suhu >= 39 C; Sistolik < 90 mmHg; Nadi > 130 bpm,-1,Ditangani,-,-,dr. ICU (contoh),I01,-,IGD,0,ICU (anhar),-,-
-00015,jadj,27,sakit kaki,IGD,18,35,70,80,120,98,15,0,0,0,0,0,HIJAU,3,Tidak memenuhi kriteria MERAH/KUNING; Dipindah ke IGD oleh anhar: sakit,3,Dimonitor,ahdha,jdad,-,O02,-,-,1,-,-,-
+00015,jadj,27,sakit kaki,IGD,18,35,70,80,120,98,15,0,0,0,0,0,HIJAU,3,Tidak memenuhi kriteria MERAH/KUNING; Dipindah ke IGD oleh anhar: sakit,3,Ditangani,ahdha,jdad,dr. messi,R01,-,-,1,-,-,-
+00016,zambrud,18,sakit dada,IGD,15,36,65,75,120,7,13,0,0,0,0,0,MERAH,1,SpO2 < 90%,4,Pulang,gilang,momy,dr. messi,R01,-,-,0,Pulang (anhae),15/12 13:40,-
+00017,robi,18,kebacok,IGD,27,37,55,123,140,89,4,1,0,1,1,1,MERAH,1,SpO2 < 90%; GCS <= 8; Pendarahan,10,Selesai,yoman,yoman,dr. messi,R01,l,-,0,-,15/12 13:48,-
+00018,nanma,17,sakit kepala,Umum,11,36,65,105,95,91,9,0,0,0,0,0,KUNING,2,GCS 9-13; Sistolik 90-100; Nadi 101-130,8,Dirujuk ke Saraf,joko,re,dr. Anhar,U01,sraf,-,0,-,15/12 14:26,-
+00018,nanma,17,sakit kepala,Saraf,11,36,65,105,95,91,9,0,0,0,0,0,KUNING,2,GCS 9-13; Sistolik 90-100; Nadi 101-130,8,Ditangani,joko,re,dr. Niel,S01,sraf,Umum,0,-,15/12 14:26,-
+00019,joni,37,sakit gigi,IGD,25,40,66,120,140,85,8,0,0,0,0,0,MERAH,1,Suhu >= 39 C; SpO2 < 90%; GCS <= 8,10,Selesai,huhu,huhu,dr. messi,R01,l,-,0,-,15/12 14:38,-
+00020,jaki,35,skit,IGD,14,39,80,70,115,96,14,0,0,0,0,0,MERAH,1,Suhu >= 39 C,1,Dimonitor,kiki,anhar,-,O01,-,-,0,-,15/12 14:40,-
+00021,juki,29,sakit kepala,IGD,15,36,65,70,120,96,14,0,0,0,0,0,HIJAU,3,Stabil / tidak memenuhi kriteria MERAH/KUNING; Eskalasi ke IGD dari Umum oleh anhar: semkain parah,1,Dimonitor,joko,anhar,-,O03,-,-,1,-,15/12 14:41,-
+00022,pp,17,sakit pala,Forensik/Jenazah,0,0,0,0,0,0,0,0,0,0,0,0,HITAM,4,Tidak bernapas dan nadi 0 (DOA),-1,Meninggal (DOA),udin,-,-,-,-,-,0,-,15/12 15:00,-
+00023,oo,99,oo,Forensik/Jenazah,0,0,0,0,0,0,0,0,0,0,0,0,HITAM,4,Tidak bernapas dan nadi 0 (DOA),-1,Meninggal.,ppo,-,-,-,-,-,0,-,15/12 15:13,-
